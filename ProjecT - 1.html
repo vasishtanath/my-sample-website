@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web Site Creation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <h1>Website Building</h1>
+
+    <button class="btn btn-primary" onclick="showImage()">
+        Click Me
+    </button>
+
+    <br><br>
+
+    <img id="myImage" src="hill.jpg" width="300"
+         style="display:none;">
+
+    <script>
+        function showImage() {
+            document.getElementById("myImage").style.display = "block";
+        }
+    </script>
+</body>
+</html>
